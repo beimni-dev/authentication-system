@@ -11,11 +11,11 @@
  
     <h2>Login Form</h2>
 
-    <form>
+    <form action="login.php" method="POST">
         <label>Username:</label>
-        <input type="text" required>
+        <input type="text" name="username">
         <label>Password:</label>
-        <input type="password" required>
+        <input type="password" name="password">
 
         <button type="submit" class="login-btn">Login</button>
         <button type="reset" class="clear-btn">Clear</button>
@@ -24,6 +24,5 @@
     <p><a href="#">Create New Account</a></p>
 
 </div>
-
 </body>
 </html>
